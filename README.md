@@ -119,3 +119,5 @@ My planned progression is:
 ## Repository Status
 
 This repository is a work in progress and a record of continuous learning, not a complete DSA reference. The focus is on understanding, steady improvement, and writing better solutions with each new iteration.
+
+Day - 2: (9. Palindrome Number - leetcode)
